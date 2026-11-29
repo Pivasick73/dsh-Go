@@ -33,6 +33,15 @@ jobs:
         with:
           channel: stable
 
+      # runtime/tawcroot builds libtawcroot.so with the NDK pinned in
+      # runtime/tawcroot/source.json; without it the release build refuses to run.
+      - name: Install the Android NDK
+        run: |
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          [ -x "$sdkmanager" ] || sdkmanager="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$sdkmanager" --licenses >/dev/null 2>&1 || true
+          "$sdkmanager" "ndk;28.2.13676358"
+
       # The APK bundles the Linux runtime (proot + Ubuntu + Node + DSH). It is not
       # in the repository, so build the arm64-v8a image first.
       - name: Build the bundled Linux runtime
