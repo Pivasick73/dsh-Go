@@ -52,7 +52,11 @@ jobs:
         run: python3 app/tool/l10n_merge.py --locale ru
 
       - name: Build the side-by-side APK
-        run: tooling/build-apk.sh --side --no-companion --no-star
+        run: |
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358"
+          echo "NDK: $ANDROID_NDK_HOME"
+          cat "$ANDROID_NDK_HOME/source.properties"
+          tooling/build-apk.sh --side --no-companion --no-star
 
       - uses: actions/upload-artifact@v4
         with:
