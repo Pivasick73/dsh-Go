@@ -1,0 +1,9 @@
+{
+  "nearbyThisChat": "Этот чат",
+  "nearbyPermissionTitle": "Права для этого чата",
+  "nearbyNewChatDefault": "Новые чаты: {name}",
+  "nearbySetAsDefault": "Для новых чатов",
+  "nearbyManageModels": "Управление моделями",
+  "nearbyPermissionPill": "Права для этого чата: {name}",
+  "nearbyChange": "Сменить"
+}

@@ -141,6 +141,7 @@ class SettingsSearchIndex {
     required List<FeatureSection> features,
     required L10n zh,
     required L10n en,
+    L10n? ru,
     bool androidFeatures = true,
     bool ios = false,
   }) {
@@ -152,7 +153,7 @@ class SettingsSearchIndex {
       _spots.add((
         spot: spot,
         langs: [
-          for (final l in [zh, en])
+          for (final l in [zh, en, if (ru != null) ru])
             _Words(spot.titleOn(harmony: harmony)(l), [
               ..._split((harmony ? spot.ohosKeywords ?? spot.keywords : spot.keywords)?.call(l)),
               ?spot.altTitle?.call(l),
@@ -168,7 +169,7 @@ class SettingsSearchIndex {
           item: item,
           section: section,
           langs: [
-            for (final l in [zh, en]) _Words(item.titleIn(l), const [], section.titleIn(l)),
+            for (final l in [zh, en, if (ru != null) ru]) _Words(item.titleIn(l), const [], section.titleIn(l)),
           ],
         ));
       }

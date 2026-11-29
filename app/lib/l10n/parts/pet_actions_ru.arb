@@ -1,0 +1,11 @@
+{
+  "petActionSending": "Отправка…",
+  "petActionTargetChanged": "Хост изменился. Откройте «Быстрый вопрос» снова — текст сохранён.",
+  "petActionSendFailed": "Не удалось отправить. Текст сохранён, попробуйте ещё раз.",
+  "petActionBusy": "Этот чат занят. Выберите «Новый чат».",
+  "petActionVoiceMissing": "Сначала скачайте офлайн-модель голоса в приложении.",
+  "petActionVoiceTitle": "Голос для быстрого вопроса",
+  "petActionVoiceReturn": "Назад к питомцу",
+  "petActionVoiceStop": "Закончить запись",
+  "petActionVoiceStart": "Записать"
+}

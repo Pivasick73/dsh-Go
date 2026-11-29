@@ -256,6 +256,7 @@ final _searchIndexProvider = Provider.autoDispose.family<SettingsSearchIndex, _I
     features: ref.watch(featureSectionsProvider),
     zh: lookupL10n(AppLocale.zhCN),
     en: lookupL10n(AppLocale.en),
+    ru: lookupL10n(AppLocale.ru),
     androidFeatures: key.androidFeatures,
     ios: ref.watch(operatingSystemProvider) == 'ios',
   ),

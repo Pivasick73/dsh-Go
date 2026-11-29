@@ -1,0 +1,7 @@
+{
+  "mediaImageLoading": "Загрузка изображения",
+  "mediaImageReload": "Перезагрузить изображение",
+  "mediaImageReloadHint": "Читает файл заново; без новой генерации и списаний",
+  "mediaVideoNoPoster": "Нажмите, чтобы воспроизвести видео",
+  "mediaSavedFilesCount": "{count, plural, one{Сохранён {count} файл в галерею} few{Сохранено {count} файла в галерею} many{Сохранено {count} файлов в галерею} other{Сохранено {count} файла в галерею}}"
+}

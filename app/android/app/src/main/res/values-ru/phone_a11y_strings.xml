@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки службы специальных возможностей для управления телефоном (phone/a11y). Отдельный файл, чтобы
+     правки строк других модулей его не задевали. Здесь английский, китайский в values-zh/. -->
+<resources>
+    <string name="phone_a11y_label">Управление телефоном DSH</string>
+    <string name="phone_a11y_description">Работает, только когда вы просите DSH что-то сделать на телефоне: он читает текст на текущем экране (и при необходимости делает снимок экрана), затем нажимает, вводит и смахивает, как вы просили. Содержимое экрана отправляется модели DeepSeek, выбранной в DSH. Пока он работает, полоска вверху экрана позволяет в любой момент поставить паузу, остановить или поправить задачи; на отправку, оплату и удаление он сначала спрашивает вас. DSH никогда не вводит пароли и коды подтверждения, не платит за вас и не меняет настройки системы и разрешения.</string>
+    <!-- Элемент управления: шарик, капсула и карточка (phone/a11y/OverlayBall.kt, OverlayCapsule.kt); docs/design/phone-overlay.md. -->
+    <string name="overlay_ball_running">DSH использует ваш телефон. Нажмите, чтобы развернуть, удерживайте, чтобы остановить</string>
+    <string name="overlay_ball_paused">Пауза. Нажмите, чтобы развернуть, удерживайте, чтобы остановить</string>
+    <string name="overlay_ball_waiting">DSH ждёт вас. Нажмите, чтобы развернуть</string>
+    <string name="overlay_ball_stopped">Остановлено</string>
+    <string name="overlay_collapse">Скрыть подробности</string>
+    <string name="overlay_expand">Показать подробности</string>
+    <string name="overlay_fold">Свернуть в шарик</string>
+    <string name="overlay_fold_row">Свернуть в шарик</string>
+    <string name="overlay_hold_hint">Удерживайте паузу или шарик секунду, чтобы остановить</string>
+    <string name="overlay_thought">Что DSH думает</string>
+    <string name="overlay_stop_description">Остановить действия DSH</string>
+    <string name="overlay_back_description">Вернуться в DSH Go</string>
+    <string name="overlay_stop_row">Стоп</string>
+    <string name="overlay_step">Шаг %1$d</string>
+    <string name="overlay_dsh_working">DSH за работой</string>
+    <string name="overlay_screen_view">Фоновый экран, только просмотр. Нажмите, чтобы изменить размер</string>
+    <string name="overlay_screen_minimize">Свернуть фоновый экран</string>
+    <string name="overlay_screen_restore">Фоновый экран свёрнут. Нажмите, чтобы развернуть</string>
+    <string name="overlay_paused_short">Пауза</string>
+    <string name="overlay_waiting">Ждёт вас ниже</string>
+    <string name="overlay_waived">Подтверждение не нужно</string>
+    <string name="overlay_meta_separator">" · "</string>
+    <string name="overlay_unlocks_review">Проверить</string>
+    <string name="overlay_unlock_system">настройки системы</string>
+    <string name="overlay_unlock_secrets">пароли и коды</string>
+    <string name="overlay_unlock_own_app">само DSH Go</string>
+    <string name="overlay_list_separator">", "</string>
+    <!-- Действие шарика для экранного диктора, останавливающее задачу. -->
+    <item type="id" name="overlay_action_stop" />
+    <!-- Действия капсулы для экранного диктора: где она прижата (её нельзя перетащить обзором) и сворачивание. -->
+    <item type="id" name="overlay_action_left" />
+    <item type="id" name="overlay_action_centre" />
+    <item type="id" name="overlay_action_right" />
+    <item type="id" name="overlay_action_fold" />
+    <string name="overlay_move_left">Сдвинуть влево</string>
+    <string name="overlay_move_centre">Сдвинуть в центр</string>
+    <string name="overlay_move_right">Сдвинуть вправо</string>
+    <string name="overlay_preview_waiting">Ожидание фонового экрана…</string>
+    <string name="overlay_preview_protected">Защищённый экран. Предпросмотр скрыт.</string>
+    <string name="overlay_preview_unavailable">Предпросмотр фонового экрана недоступен.</string>
+    <string name="overlay_control_rejected">Задача не приняла это управляющее действие.</string>
+    <string name="overlay_steer_rejected">Не отправлено. Задача больше не принимает это сообщение; ваш текст сохранён.</string>
+    <string name="overlay_preview_in_use">Уже показывается предпросмотр другой задачи</string>
+    <string name="background_parallel_limit_invalid">Выберите 1, 2 или 3 фоновые задачи.</string>
+    <string name="background_parallel_limit_save_failed">Не удалось сохранить лимит фоновых задач. Попробуйте снова.</string>
+</resources>

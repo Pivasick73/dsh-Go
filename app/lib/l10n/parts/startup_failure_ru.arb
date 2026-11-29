@@ -1,0 +1,6 @@
+{
+  "phoneStartupFailureStopping": "Сбой запуска, остановка",
+  "phoneStartupFailureStoppingDetail": "Сбой запуска, остановка. {reason}",
+  "phoneStartupTokenTimeout": "Запуск не дождался: маркер запуска не пришёл за 180 секунд. Проверьте логи.",
+  "phoneStartupPortNotReady": "Маркер запуска пришёл, но порт локального сервиса не готов. Проверьте логи."
+}

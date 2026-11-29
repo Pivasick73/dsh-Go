@@ -1,0 +1,18 @@
+{
+  "a11yRestoreTitle": "Автовосстановление спец. возможностей",
+  "searchKwA11yRestore": "доступность,спецвозможности,восстановление,переподключение,автовосстановление,разрешение,ADB,Shizuku,Sui,root",
+  "a11yRestoreNeedsGrant": "Нужно разрешение",
+  "a11yRestoreNotice": "После включения спец. возможности будут включаться сами, если их отключат в настройках системы. Чтобы отключить управление телефоном, отключите его в DSH Go.",
+  "a11yRestoreForceStop": "После принудительной остановки откройте DSH Go заново, чтобы вернуть службу.",
+  "a11yRestoreGrant": "Разрешить и включить",
+  "a11yRestoreGrantShizuku": "Через Shizuku",
+  "a11yRestoreGrantShizukuPermission": "Разрешите Shizuku, затем доступ",
+  "a11yRestoreGrantAdb": "Через прямой ADB",
+  "a11yRestoreRootNote": "Через уже разрешённое root-подключение выдаётся только это разрешение.",
+  "a11yRestoreSetup": "Настроить Shizuku или беспроводную отладку",
+  "a11yRestoreWaiting": "Разрешите запрос в Shizuku",
+  "a11yRestoreWaitingSui": "Разрешите запрос в Sui",
+  "a11yRestoreComputer": "Или подключите компьютер и один раз выполните:",
+  "a11yRestoreCopy": "Копировать команду",
+  "a11yRestoreCopied": "Команда скопирована"
+}

@@ -1,0 +1,23 @@
+{
+  "tavernScripts": "Библиотека скриптов",
+  "tavernScriptsEmpty": "Глобальных скриптов пока нет",
+  "tavernScriptsEmptyMessage": "Можно импортировать JSON скрипта из Tavern Helper; включённые работают на всём полотне страницы.",
+  "tavernScriptsImport": "Импорт скриптов",
+  "tavernScriptsImported": "{count, plural, one{В библиотеку добавлен {count} скрипт} few{В библиотеку добавлено {count} скрипта} many{В библиотеку добавлено {count} скриптов} other{В библиотеку добавлено {count} скрипта}}",
+  "tavernScriptsExportAll": "Экспорт всех",
+  "tavernScriptsOrder": "Порядок",
+  "tavernScriptsOrderNote": "Они идут сверху вниз. Тяните за ручку справа, чтобы переместить.",
+  "tavernScriptCount": "{count}",
+  "tavernScriptUnnamed": "Без названия",
+  "tavernScriptOpenFolder": "Открыть папку",
+  "tavernScriptExport": "Экспорт",
+  "tavernScriptDelete": "Удалить",
+  "tavernScriptDeleteTitle": "Удалить «{name}»?",
+  "tavernScriptDeleteMessage": "Его переменные и кнопки удалятся вместе с ним. Вернуть их нельзя.",
+  "tavernChatScripts": "Скрипты",
+  "tavernChatScriptsNote": "В порядке запуска",
+  "tavernScriptSourceGlobal": "Глобальный",
+  "tavernScriptSourcePreset": "Пресет",
+  "tavernScriptSourceCard": "Карта",
+  "tavernChatScriptsSkipped": "{count, plural, one{Не запустился {count} скрипт} few{Не запустилось {count} скрипта} many{Не запустилось {count} скриптов} other{Не запустилось {count} скрипта}}"
+}

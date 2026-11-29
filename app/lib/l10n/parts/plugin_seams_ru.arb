@@ -1,0 +1,8 @@
+{
+  "seamsTitle": "Интерфейс приложения",
+  "seamsOverlay": "Оверлей чата",
+  "seamsOverlayNote": "Поверх чата; уступает при нехватке памяти",
+  "seamsSidebarPage": "Пункт сайдбара",
+  "seamsSettingsPage": "Страница настроек плагина",
+  "seamsDetailPage": "Расширение карточки плагина"
+}

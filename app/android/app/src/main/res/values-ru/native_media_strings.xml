@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Возможности плагинов (nativemedia/): индикатор прослушивания и клавиша закрытия субтитров. -->
+<resources>
+    <string name="native_media_listening">%1$s слушает</string>
+    <string name="native_media_stop">Стоп</string>
+    <string name="native_media_close_caption">Закрыть субтитры</string>
+</resources>

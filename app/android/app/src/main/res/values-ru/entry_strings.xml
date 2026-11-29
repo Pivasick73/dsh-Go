@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ярлыки быстрого запуска и плитка быстрых настроек (shortcuts/, tile/). Отдельный файл, чтобы
+     правки строк других модулей его не задевали. Здесь английский, китайский в values-zh/. -->
+<resources>
+    <string name="shortcut_new_chat">Новый чат</string>
+    <string name="shortcut_voice_input">Голосовой ввод</string>
+    <string name="tile_new_chat">Новый чат</string>
+</resources>

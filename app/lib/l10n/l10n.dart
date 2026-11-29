@@ -22,10 +22,11 @@ bool get wordsForIos => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
 abstract final class AppLocale {
   static const zhCN = Locale('zh', 'CN');
   static const en = Locale('en');
+  static const ru = Locale('ru');
 
   /// Locales MaterialApp offers. zh_CN (not bare zh) keeps CJK glyphs
   /// Chinese on non-Chinese systems (typography.dart「汉字字形」).
-  static const supported = [zhCN, en];
+  static const supported = [zhCN, en, ru];
 
   static Locale _locale = zhCN;
   static L10n _l10n = lookupL10n(zhCN);
@@ -33,24 +34,37 @@ abstract final class AppLocale {
   /// The locale in use (zh_CN until the app resolves one; tests keep it).
   static Locale get current => _locale;
 
-  static bool get isEnglish => _locale.languageCode == 'en';
+  /// True whenever the UI should use Latin text: English itself, and every
+  /// other non-Chinese language (Russian takes the English branch of the
+  /// hand-written zh/en pairs scattered outside the ARB catalogs, so no
+  /// Chinese leaks into the interface).
+  static bool get isEnglish => _locale.languageCode != 'zh';
+
+  static bool get isRussian => _locale.languageCode == 'ru';
 
   static L10n get l10n => _l10n;
 
   /// Switches [appL10n] to [locale] (zh_CN or en).
   static void use(Locale locale) {
-    final next = locale.languageCode == 'en' ? en : zhCN;
+    final next = forLanguageCode(locale.languageCode);
     if (next == _locale) return;
     _locale = next;
     _l10n = lookupL10n(next);
   }
 
-  /// Chinese for any Chinese system language, English for everything else.
+  /// The fixed locale for a language code; Chinese for anything else.
+  static Locale forLanguageCode(String code) => switch (code) {
+    'en' => en,
+    'ru' => ru,
+    _ => zhCN,
+  };
+
   static Locale resolve(Locale? chosen, List<Locale>? system) {
-    if (chosen != null) return chosen.languageCode == 'en' ? en : zhCN;
+    if (chosen != null) return forLanguageCode(chosen.languageCode);
     for (final l in system ?? const <Locale>[]) {
       if (l.languageCode == 'zh') return zhCN;
       if (l.languageCode == 'en') return en;
+      if (l.languageCode == 'ru') return ru;
     }
     return (system == null || system.isEmpty) ? zhCN : en;
   }

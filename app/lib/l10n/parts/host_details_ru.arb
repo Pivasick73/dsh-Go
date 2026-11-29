@@ -1,0 +1,4 @@
+{
+  "hostDetailsConnectionType": "Тип подключения",
+  "hostDetailsSshNetworkHint": "Через SSH-туннель. Проверка маршрутов LAN / P2P и замер задержки для этого подключения недоступны."
+}

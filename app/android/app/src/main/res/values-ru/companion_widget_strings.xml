@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Виджет комнаты компаньона на главном экране (companion/CompanionWidget.kt). Приложение само
+     присылает, что она делает и говорит, на своём языке; эти строки — до этого и для выбора виджета. -->
+<resources>
+    <string name="companion_widget_label">Комната компаньона</string>
+    <string name="companion_widget_description">Она на вашем главном экране. Нажмите, чтобы заглянуть.</string>
+    <string name="companion_widget_name">Девочка-кит</string>
+    <string name="companion_widget_waiting">Ждёт вас в комнате</string>
+    <string name="companion_widget_asleep">Спит</string>
+</resources>
